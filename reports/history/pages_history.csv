@@ -1,0 +1,10 @@
+timestamp,url,status_code,ok,ttfb_ms,total_ms,bytes,score,changed
+2025-12-24 01:41:59,https://admissions.kpfu.ru/robots.txt,200,1,2442,2442,189,50,0
+2025-12-24 01:41:59,https://admissions.kpfu.ru/en/%d0%b1%d0%b5%d0%b7-%d1%80%d1%83%d0%b1%d1%80%d0%b8%d0%ba%d0%b8/,404,0,2817,2817,4096,0,
+2025-12-24 01:41:59,https://admissions.kpfu.ru/kontakty/,200,1,3421,3421,4096,80,1
+2025-12-24 01:41:59,https://admissions.kpfu.ru/sitemap.xml,200,1,3562,3562,708,50,0
+2025-12-24 01:41:59,https://admissions.kpfu.ru/dokumenty/,200,1,3575,3575,4096,80,1
+2025-12-24 01:41:59,https://admissions.kpfu.ru/без-рубрики/привет-мир/,200,1,3585,3585,4096,90,
+2025-12-24 01:41:59,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,200,1,3705,3705,4096,80,1
+2025-12-24 01:41:59,https://admissions.kpfu.ru/programs/,200,1,3769,3769,4096,80,1
+2025-12-24 01:41:59,https://admissions.kpfu.ru/,200,1,4002,4002,4096,80,1

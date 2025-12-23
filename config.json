@@ -1,0 +1,74 @@
+{
+  "timeout_sec": 20,
+  "max_workers": 12,
+  "user_agent": "KPFU-TechPractice-Audit/2.0 (+contact: lab@kpfu.example)",
+
+  "targets": {
+    "base_domain": "admissions.kpfu.ru",
+    "seed_urls": [
+      "https://admissions.kpfu.ru/",
+      "https://admissions.kpfu.ru/programs/",
+      "https://admissions.kpfu.ru/dokumenty/",
+      "https://admissions.kpfu.ru/kontakty/",
+      "https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/",
+      "https://admissions.kpfu.ru/robots.txt",
+      "https://admissions.kpfu.ru/sitemap.xml"
+    ],
+
+    "auto_discover": {
+      "enabled": true,
+      "sitemap_candidates": [
+        "https://admissions.kpfu.ru/sitemaps.xml",
+        "https://admissions.kpfu.ru/sitemap.xml"
+      ],
+      "max_urls_from_sitemap": 60,
+      "only_same_domain": true
+    },
+
+    "crawl": {
+      "enabled": true,
+      "max_pages": 80,
+      "max_depth": 2
+    }
+  },
+
+  "hashing": {
+    "mode": "visible_text",
+    "ignore_text_regex": [
+      "\\b\\d{1,2}\\.\\d{1,2}\\.\\d{2,4}\\b",
+      "\\b\\d{1,2}:\\d{2}\\b"
+    ]
+  },
+
+  "thresholds": {
+    "slow_ms_warn": 2500,
+    "slow_ms_crit": 5000
+  },
+
+  "link_check": {
+    "enabled": true,
+    "max_links_per_page": 80,
+    "same_domain_only": true,
+    "retries": 2,
+    "ignore_regex": [
+      "/wp-json/oembed/"
+    ],
+    "ignore_extensions": [
+      ".css", ".js", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".ico", ".webp",
+      ".woff", ".woff2", ".ttf", ".eot", ".map"
+    ]
+  },
+
+  "expectations": [
+    {
+      "name": "robots.txt",
+      "url": "https://admissions.kpfu.ru/robots.txt",
+      "expect": { "status": 200, "contains": ["User-agent"] }
+    },
+    {
+      "name": "sitemap.xml",
+      "url": "https://admissions.kpfu.ru/sitemap.xml",
+      "expect": { "status": 200, "contains_any": ["<urlset", "<sitemapindex"] }
+    }
+  ]
+}

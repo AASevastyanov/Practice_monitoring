@@ -1,0 +1,60 @@
+severity,category,url,what,details
+P1,Availability,https://admissions.kpfu.ru/en/%d0%b1%d0%b5%d0%b7-%d1%80%d1%83%d0%b1%d1%80%d0%b8%d0%ba%d0%b8/,Недоступно,status=404 err=
+P3,Content,https://admissions.kpfu.ru/,Нет H1,Слабая структура заголовков
+P3,Content,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет H1,Слабая структура заголовков
+P3,Content,https://admissions.kpfu.ru/dokumenty/,Нет H1,Слабая структура заголовков
+P3,Content,https://admissions.kpfu.ru/kontakty/,Нет H1,Слабая структура заголовков
+P3,Content,https://admissions.kpfu.ru/programs/,Нет H1,Слабая структура заголовков
+P3,Content,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет H1,Слабая структура заголовков
+P3,Perf,https://admissions.kpfu.ru/,Медленно,total_ms=4002 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Медленно,total_ms=3705 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/dokumenty/,Медленно,total_ms=3575 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/kontakty/,Медленно,total_ms=3421 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/programs/,Медленно,total_ms=3769 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/sitemap.xml,Медленно,total_ms=3562 (warn>=2500)
+P3,Perf,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Медленно,total_ms=3585 (warn>=2500)
+P3,SEO,https://admissions.kpfu.ru/,Нет meta description,Сниппет в поиске будет хуже
+P3,SEO,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет meta description,Сниппет в поиске будет хуже
+P3,SEO,https://admissions.kpfu.ru/dokumenty/,Нет meta description,Сниппет в поиске будет хуже
+P3,SEO,https://admissions.kpfu.ru/kontakty/,Нет meta description,Сниппет в поиске будет хуже
+P3,SEO,https://admissions.kpfu.ru/programs/,Нет meta description,Сниппет в поиске будет хуже
+P3,Security,https://admissions.kpfu.ru/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/dlya-inostrannyx-grazhdan/,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/dokumenty/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/dokumenty/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/dokumenty/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/dokumenty/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/dokumenty/,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/kontakty/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/kontakty/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/kontakty/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/kontakty/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/kontakty/,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/programs/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/programs/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/programs/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/programs/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/programs/,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/robots.txt,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/robots.txt,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/robots.txt,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/robots.txt,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/robots.txt,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/sitemap.xml,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/sitemap.xml,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/sitemap.xml,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/sitemap.xml,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/sitemap.xml,Нет Permissions-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет Content-Security-Policy,Рекомендуется добавить CSP
+P3,Security,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет X-Frame-Options,Защита от clickjacking
+P3,Security,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет X-Content-Type-Options,Рекомендуется nosniff
+P3,Security,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет Referrer-Policy,Рекомендуется настроить
+P3,Security,https://admissions.kpfu.ru/без-рубрики/привет-мир/,Нет Permissions-Policy,Рекомендуется настроить

@@ -1,0 +1,2 @@
+timestamp,pages_total,ok,not_ok,slow_warn,slow_crit,changed,issues_total,broken_links,tls_days_left
+2025-12-24 01:42:00,9,8,1,8,0,5,59,0,60
